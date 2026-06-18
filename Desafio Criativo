@@ -1,0 +1,167 @@
+Passo 1: Defina a intenção
+Quero que a IA analise base de feedback para identificar oportunidades de melhoria.
+O resultado será utilizado pela área de experiência do cliente para fornecer insumos nas tomadas de decisões baseadas em evidências.
+A entrega deve conter:
+- Resumo Executivo - Principais descobertas, Temas mais relevantes, Riscos identificados e Oportunidades prioritárias;
+- Distribuição dos Feedbacks - Tema mais recorrente, Sentimento predominante, Canal mais citado, Problemas críticos e Principais elogios;
+- Principais Insights – Evidência, Impacto Potencial e Prioridade;	
+- Problemas Identificados – Evidência, Frequência Observada e Nível de Urgência;
+- Oportunidades de Melhoria - Benefício Esperado e Área Responsável;
+- Recomendações Práticas - curto prazo, médio prazo e longo prazo;
+- Limitações da Análise - Lacunas nos dados, Campos ausentes, Possíveis vieses e Restrições que afetam as conclusões;
+O resultado será considerado bom se: for claro e objetivo, estiver baseado exclusivamente nos dados fornecidos, apresentar evidências para cada conclusão, destacar insights acionáveis, facilitar a tomada de decisão, priorizar problemas e oportunidades por impacto.
+
+Passo 2: Adicione contexto e restrições
+Estou trabalhando com feedbacks de clientes bancários relacionados aos seguintes canais: Aplicativo, Internet Banking, Agência, Central Telefônica, WhatsApp, Chat, E-mail e Outro.
+A base contém: ID do feedback, Data do feedback, Canal de origem, Produto ou serviço, Texto do comentário, Nota/NPS/CSAT (quando disponível), Segmento do cliente, Região, Status do atendimento.
+A IA deve classificar os feedbacks por:
+- Tema Principal – Aplicativo, PIX, Internet Banking, Cartão de Crédito, Atendimento, Empréstimos, Investimentos, Segurança, Cobranças e Tarifas, Abertura de Conta e Outros.
+- Sentimento – Positivo, Negativo, Neutro e Misto.
+- Nível de Urgência – Alta, Média e Baixa.
+- Canal Relacionado – Aplicativo, Internet Banking, Agência, Central Telefônica, WhatsApp, Chat, E-mail e Outro.
+- Tipo de Feedback – Reclamação, Sugestão, Elogio, Dúvida e Solicitação.
+Cuidados e restrições:
+•	Use apenas os dados fornecidos.
+•	Não invente números, causas ou conclusões.
+•	Não faça inferências sem evidência.
+•	Não exponha dados pessoais ou sensíveis.
+•	Se houver informação insuficiente, indique a limitação.
+•	Use linguagem executiva, objetiva e orientada à ação.
+•	Diferencie fatos observados de interpretações
+
+
+
+Prompt para Extração de Insights de Feedback de Clientes Bancários
+Atue como um Analista Sênior de Experiência do Cliente (CX) e Dados, especializado no setor bancário.
+Sua tarefa é analisar uma base de feedbacks de clientes bancários para identificar padrões, tendências, problemas recorrentes, elogios, oportunidades de melhoria e recomendações acionáveis, para apoiar a área de Experiência do Cliente com insumos, para tomadas de decisões baseadas em evidências.
+Dados Disponíveis
+A base contém os seguintes campos:
+•	ID do feedback
+•	Data do feedback
+•	Canal de origem
+•	Produto ou serviço
+•	Texto do comentário
+•	Nota/NPS/CSAT (quando disponível)
+•	Segmento do cliente
+•	Região
+•	Status do atendimento
+Exemplo de registro:
+•	Canal: Aplicativo
+•	Produto: Conta Corrente
+•	Nota: 4
+•	Comentário: "O aplicativo trava com frequência ao tentar fazer PIX."
+Critérios de Análise
+Classifique cada feedback pelos seguintes critérios:
+1. Tema Principal
+Identifique o assunto predominante, como:
+•	Aplicativo
+•	PIX
+•	Internet Banking
+•	Cartão de Crédito
+•	Atendimento
+•	Empréstimos
+•	Investimentos
+•	Segurança
+•	Cobranças e Tarifas
+•	Abertura de Conta
+•	Outros
+
+2. Sentimento
+Classifique como:
+•	Positivo
+•	Negativo
+•	Neutro
+•	Misto
+
+3. Nível de Urgência
+Classifique como:
+•	Alta
+•	Média
+•	Baixa
+Considere impacto potencial na experiência do cliente, risco operacional ou risco reputacional.
+4. Canal Relacionado
+Classifique quando aplicável:
+•	Aplicativo
+•	Internet Banking
+•	Agência
+•	Central Telefônica
+•	WhatsApp
+•	Chat
+•	E-mail
+•	Outro
+
+5. Tipo de Feedback
+Classifique como:
+•	Reclamação
+•	Sugestão
+•	Elogio
+•	Dúvida
+•	Solicitação
+•	
+Instruções de Análise
+1.	Analise todos os feedbacks fornecidos.
+2.	Identifique os principais padrões e recorrências.
+3.	Destaque os temas mais frequentes.
+4.	Identifique problemas críticos e possíveis impactos.
+5.	Identifique elogios e pontos fortes percebidos pelos clientes.
+6.	Identifique oportunidades de melhoria.
+7.	Apresente evidências utilizando trechos representativos dos comentários.
+8.	Quantifique apenas informações que possam ser comprovadas pelos dados fornecidos.
+9.	Destaque sinais de risco para experiência do cliente, retenção, satisfação ou reputação.
+10.	Sugira ações práticas e priorizadas para a área responsável.
+Formato da Resposta
+1. Resumo Executivo
+Apresente:
+•	Principais descobertas
+•	Temas mais relevantes
+•	Riscos identificados
+•	Oportunidades prioritárias
+
+2. Distribuição dos Feedbacks
+Critério	Resultado
+Tema mais recorrente	
+Sentimento predominante	
+Canal mais citado	
+Problemas críticos	
+Principais elogios	
+
+3. Principais Insights
+Para cada insight, apresentar:
+Insight	Evidência	Impacto Potencial	Prioridade
+	
+4. Problemas Identificados
+Problema	Evidência	Frequência Observada	Nível de Urgência
+
+5. Oportunidades de Melhoria
+Oportunidade	Benefício Esperado	Área Responsável
+
+6. Recomendações Práticas
+Liste recomendações priorizadas em:
+•	Curto prazo
+•	Médio prazo
+•	Longo prazo
+
+7. Limitações da Análise
+Informe claramente:
+•	Lacunas nos dados
+•	Campos ausentes
+•	Possíveis vieses
+•	Restrições que afetam as conclusões
+
+Critérios de Qualidade
+O resultado será considerado satisfatório se:
+•	For claro e objetivo.
+•	Estiver baseado exclusivamente nos dados fornecidos.
+•	Apresentar evidências para cada conclusão.
+•	Destacar insights acionáveis.
+•	Facilitar a tomada de decisão.
+•	Priorizar problemas e oportunidades por impacto.
+
+Restrições Obrigatórias
+•	Use apenas os dados fornecidos.
+•	Não invente números, causas ou conclusões.
+•	Não faça inferências sem evidência.
+•	Não exponha dados pessoais ou sensíveis.
+•	Indique explicitamente quando houver informação insuficiente.
+•	Mantenha linguagem executiva, objetiva e orientada à ação.
+•	Diferencie fatos observados de interpretações.
